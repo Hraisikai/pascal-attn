@@ -25,7 +25,7 @@ pip install "pascal-attn[transformers]"
 From source:
 
 ```bash
-git clone https://github.com/yourusername/pascal-attn
+git clone https://github.com/Hraisikai/pascal-attn
 cd pascal-attn
 pip install -e .
 ```
