@@ -30,7 +30,7 @@ transformers = ["transformers>=4.36"]
 dev = ["pytest", "pytest-benchmark"]
 
 [project.urls]
-Repository = "https://github.com/yourusername/pascal-attn"
+Repository = "https://github.com/hraisikai/pascal-attn"
 
 [tool.hatch.build.targets.wheel]
 packages = ["pascal_attn"]
